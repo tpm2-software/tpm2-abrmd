@@ -648,7 +648,7 @@ out:
 }
 
 /* public info structure */
-static const TSS2_TCTI_INFO tss2_tcti_info = {
+static const TSS2_TCTI_INFO tss2_tcti_abrmd_info = {
     .version = TSS2_TCTI_TABRMD_VERSION,
     .name = "tcti-abrmd",
     .description = "TCTI module for communication with tabrmd.",
@@ -662,5 +662,5 @@ static const TSS2_TCTI_INFO tss2_tcti_info = {
 const TSS2_TCTI_INFO*
 Tss2_Tcti_Info (void)
 {
-    return &tss2_tcti_info;
+    return &tss2_tcti_abrmd_info;
 }
